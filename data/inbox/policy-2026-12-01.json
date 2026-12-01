@@ -1,0 +1,20 @@
+{
+  "source": "대한민국 정책브리핑 (korea.kr)",
+  "collected_at": "2026-12-01",
+  "method": "키워드 검색 + 제목 필터",
+  "queries_ok": 44,
+  "queries_failed": 0,
+  "searched_total": 725,
+  "matched_total": 67,
+  "already_known": 66,
+  "note": "수집 후보. Claude 세션이 검토·분석해 data/policy_items.json으로 승격한다.",
+  "candidates": [
+    {
+      "news_id": "156791784",
+      "title": "K-City 찾은 법제처, 자율주행자동차 기술 개발 현장 의견 청취",
+      "lead": "K-City 찾은 법제처 , 자율주행",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791784",
+      "matched_by": "자율주행"
+    }
+  ]
+}

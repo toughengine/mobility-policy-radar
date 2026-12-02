@@ -1,0 +1,41 @@
+{
+  "source": "대한민국 정책브리핑 (korea.kr)",
+  "collected_at": "2026-12-03",
+  "method": "키워드 검색 + 제목 필터",
+  "queries_ok": 44,
+  "queries_failed": 0,
+  "searched_total": 725,
+  "matched_total": 69,
+  "already_known": 65,
+  "note": "수집 후보. Claude 세션이 검토·분석해 data/policy_items.json으로 승격한다.",
+  "candidates": [
+    {
+      "news_id": "156791880",
+      "title": "우리 전기차 산업의 글로벌 도약 지원",
+      "lead": "... 수 있도록 총력 을 다하겠다\"고 강조했다. ｢산업경쟁력강화 관계장관회의｣를 겸하여 개최된 이날 회의에서는 ｢전기차",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791880",
+      "matched_by": "전기차"
+    },
+    {
+      "news_id": "156791864",
+      "title": "우리 전기차 산업의 글로벌 도약 지원",
+      "lead": "우리 전기차",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791864",
+      "matched_by": "전기차"
+    },
+    {
+      "news_id": "156791860",
+      "title": "「전기차 산업 경쟁력 강화방안」 발표",
+      "lead": "정부는 12.2(수) 08:30 이형일 부총리 주재 로 열린 비상경제장관 회의 에서 전기차",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791860",
+      "matched_by": "전기차"
+    },
+    {
+      "news_id": "156791857",
+      "title": "글로벌 시장을 주도하는 '전기차 선도국' 도약 추진 - 「전기차 산업 경쟁력 강화방안」 발표 -",
+      "lead": "글로벌 시장을 주도하는 '전기차",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791857",
+      "matched_by": "전기차"
+    }
+  ]
+}

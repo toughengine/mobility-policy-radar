@@ -5,8 +5,8 @@
   "queries_ok": 44,
   "queries_failed": 0,
   "searched_total": 725,
-  "matched_total": 69,
-  "already_known": 69,
+  "matched_total": 68,
+  "already_known": 68,
   "note": "수집 후보. Claude 세션이 검토·분석해 data/policy_items.json으로 승격한다.",
   "candidates": []
 }

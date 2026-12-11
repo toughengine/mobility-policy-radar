@@ -1,0 +1,27 @@
+{
+  "source": "대한민국 정책브리핑 (korea.kr)",
+  "collected_at": "2026-12-11",
+  "method": "키워드 검색 + 제목 필터",
+  "queries_ok": 44,
+  "queries_failed": 0,
+  "searched_total": 729,
+  "matched_total": 64,
+  "already_known": 62,
+  "note": "수집 후보. Claude 세션이 검토·분석해 data/policy_items.json으로 승격한다.",
+  "candidates": [
+    {
+      "news_id": "156793408",
+      "title": "중기부·산업부, 현대차그룹과 함께 8.5조원 규모 미래차 전환·협력사 상생협력 추진",
+      "lead": "중소벤처기업부(장관 이소영, 이하 중기부)와 산업통상부(장관 김정관, 이하 산업부)는 12월 11일(금) 현대자동차그룹 본사에서 현대차그룹과 함께 「미래차",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793408",
+      "matched_by": "미래차"
+    },
+    {
+      "news_id": "156793345",
+      "title": "산업부·중기부, 현대차그룹과 함께 8.5조원 규모 미래차 전환·협력사 상생협력 추진",
+      "lead": "산업부 · 중기부 , 현대차그룹과 함께 8.5 조원 규모 미래차",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793345",
+      "matched_by": "미래차"
+    }
+  ]
+}

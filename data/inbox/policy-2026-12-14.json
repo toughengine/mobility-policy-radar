@@ -1,0 +1,20 @@
+{
+  "source": "대한민국 정책브리핑 (korea.kr)",
+  "collected_at": "2026-12-14",
+  "method": "키워드 검색 + 제목 필터",
+  "queries_ok": 44,
+  "queries_failed": 0,
+  "searched_total": 731,
+  "matched_total": 64,
+  "already_known": 63,
+  "note": "수집 후보. Claude 세션이 검토·분석해 data/policy_items.json으로 승격한다.",
+  "candidates": [
+    {
+      "news_id": "156793635",
+      "title": "산업부-현대차, 생산세액공제 마중물로 전기차 생태계 경쟁력 강화에 속도 낸다",
+      "lead": "산업부 - 현대차 , 생산세액공제 마중물로 전기차",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793635",
+      "matched_by": "전기차"
+    }
+  ]
+}

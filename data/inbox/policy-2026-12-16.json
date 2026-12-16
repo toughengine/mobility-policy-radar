@@ -5,8 +5,23 @@
   "queries_ok": 44,
   "queries_failed": 0,
   "searched_total": 729,
-  "matched_total": 61,
+  "matched_total": 63,
   "already_known": 61,
   "note": "수집 후보. Claude 세션이 검토·분석해 data/policy_items.json으로 승격한다.",
-  "candidates": []
+  "candidates": [
+    {
+      "news_id": "156794037",
+      "title": "[차관동정] 정의경 제2차관, \"모빌리티 상용화 골든타임... 민관 원팀으로 국민 체감 성과 앞당긴다\"",
+      "lead": "[차관동정] 정의경 제2차관, \"모빌리티",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794037",
+      "matched_by": "모빌리티"
+    },
+    {
+      "news_id": "156794010",
+      "title": "리튬배터리 탑재 제품 화재 관련 소비자주의보 발령",
+      "lead": "대중교통 이용 시 리튬배터리",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794010",
+      "matched_by": "배터리"
+    }
+  ]
 }
